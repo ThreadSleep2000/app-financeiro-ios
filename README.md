@@ -94,3 +94,10 @@ HTML, CSS, JavaScript, Canvas API, Web App Manifest, Service Worker e `localStor
 5. **Não exclua o aplicativo da Tela de Início nem limpe os dados do site** durante a atualização: isso pode apagar os registros locais. O armazenamento da versão instalada pode ser separado do Safari em algumas configurações do iOS.
 
 A atualização preserva os dados enquanto você mantiver a mesma origem (endereço HTTPS) e o mesmo armazenamento local. Alterar domínio, caminho de instalação ou limpar dados do site pode impedir o acesso aos registros antigos.
+
+
+## Versão 1.2 — edição de recorrências
+
+Ao editar uma ocorrência mensal recorrente, escolha **Somente esta ocorrência** ou **Esta e todas as próximas**. A primeira opção guarda uma alteração exclusiva para aquele mês. A segunda encerra a regra anterior no mês precedente e cria uma nova regra a partir do mês selecionado, sem alterar meses anteriores. Confirmações de pagamento/recebimento já feitas são mantidas.
+
+Faça um backup antes de atualizar. A exportação agora usa a versão 3 do JSON e aceita backups das versões 1 e 2. Atualize os arquivos no mesmo endereço do GitHub Pages para preservar o armazenamento local.
