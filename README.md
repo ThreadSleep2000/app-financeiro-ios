@@ -75,3 +75,22 @@ Após alterar os arquivos no GitHub, o navegador pode continuar usando uma vers�
 ## Tecnologias
 
 HTML, CSS, JavaScript, Canvas API, Web App Manifest, Service Worker e `localStorage`. Sem dependências externas.
+
+## Atualização 1.1 — confirmação, tags e layout
+
+- Cada lançamento pode ser marcado ou desmarcado como **pago** (débito) ou **recebido** (crédito), diretamente na lista ou no resumo. Um lançamento novo começa pendente, salvo quando você marcar a opção de confirmação inicial.
+- Em recorrências, a confirmação é **individual por mês**: pagar dezembro não confirma janeiro.
+- O resumo diferencia valores **previstos** e **realizados**. Os gráficos de evolução, categoria e tags usam apenas valores confirmados.
+- Tags opcionais, separadas por vírgula, permitem filtrar e agrupar despesas além das categorias. Se um lançamento tiver várias tags, seu valor aparece em cada agrupamento de tag; portanto, a soma dos grupos pode superar o total de despesas.
+- O backup JSON versão 2 inclui os lançamentos, tags e confirmações. A importação também aceita backups antigos da versão 1.
+- Os registros anteriores continuam na mesma chave de armazenamento. **Registros antigos são considerados pendentes até você confirmá-los**; não há como deduzir automaticamente se já foram pagos ou recebidos.
+
+### Atualização de uma instalação existente no iPhone
+
+1. **Antes de atualizar**, abra o app atual e exporte um backup JSON.
+2. Substitua os arquivos publicados no GitHub Pages pelos do novo pacote, incluindo `app.js`, `extra.css`, `index.html` e `sw.js`.
+3. Aguarde o GitHub Pages publicar a atualização e abra o endereço no Safari com conexão à internet.
+4. Feche e abra novamente o aplicativo pela Tela de Início. Se necessário, repita após alguns segundos para o cache atualizar.
+5. **Não exclua o aplicativo da Tela de Início nem limpe os dados do site** durante a atualização: isso pode apagar os registros locais. O armazenamento da versão instalada pode ser separado do Safari em algumas configurações do iOS.
+
+A atualização preserva os dados enquanto você mantiver a mesma origem (endereço HTTPS) e o mesmo armazenamento local. Alterar domínio, caminho de instalação ou limpar dados do site pode impedir o acesso aos registros antigos.
